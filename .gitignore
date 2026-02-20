@@ -1,0 +1,4 @@
+passwords.txt
+chave.key
+__pycache__/
+*.pyc
